@@ -1,12 +1,12 @@
 {
-  "total_pins": 3436,
-  "updated_at": "2026-11-30T04:31:39+00:00",
+  "total_pins": 3456,
+  "updated_at": "2026-11-30T06:31:57+00:00",
   "by_industry": {
     "beauty-cosmetics": 654,
     "fintech-finance": 300,
     "fashion-apparel": 207,
     "food-beverage": 199,
-    "events-entertainment": 164,
+    "events-entertainment": 184,
     "marketing-agency": 155,
     "travel-hospitality": 152,
     "tech-saas": 128,
@@ -51,15 +51,15 @@
     "pets": "Pets"
   },
   "by_format": {
-    "ad-creative": 1549,
+    "ad-creative": 1559,
     "instagram-post": 676,
-    "poster-flyer": 500,
+    "poster-flyer": 509,
     "story-reel": 257,
     "carousel": 151,
     "other": 124,
     "display-banner": 46,
     "email": 40,
-    "landing-page": 36,
+    "landing-page": 37,
     "packaging": 31,
     "logo-branding": 26
   },
@@ -126,6 +126,7 @@
     "gaming banner ad poster": 20,
     "education banner ad poster": 20,
     "pet banner ad poster": 20,
+    "events entertainment banner ad poster": 20,
     "automotive social media ad creative design": 19,
     "legal services social media ad creative design": 19,
     "home interior social media ad creative design": 19,
