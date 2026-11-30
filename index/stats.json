@@ -1,12 +1,12 @@
 {
-  "total_pins": 3456,
-  "updated_at": "2026-11-30T06:31:57+00:00",
+  "total_pins": 3471,
+  "updated_at": "2026-11-30T08:31:43+00:00",
   "by_industry": {
     "beauty-cosmetics": 654,
     "fintech-finance": 300,
     "fashion-apparel": 207,
     "food-beverage": 199,
-    "events-entertainment": 184,
+    "events-entertainment": 199,
     "marketing-agency": 155,
     "travel-hospitality": 152,
     "tech-saas": 128,
@@ -51,9 +51,9 @@
     "pets": "Pets"
   },
   "by_format": {
-    "ad-creative": 1559,
-    "instagram-post": 676,
-    "poster-flyer": 509,
+    "ad-creative": 1570,
+    "instagram-post": 677,
+    "poster-flyer": 512,
     "story-reel": 257,
     "carousel": 151,
     "other": 124,
@@ -67,8 +67,8 @@
     "Fintech": 141,
     "Travel ads": 100,
     "garment industry": 100,
+    "event banner ad poster": 100,
     "diwali skincare": 99,
-    "event banner ad poster": 85,
     "restaurant food promo poster design": 65,
     "medical clinic hospital social media design": 65,
     "modern furniture sofa ad creative design": 65,
