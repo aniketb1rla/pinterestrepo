@@ -167,14 +167,14 @@ construction/roofing, healthcare, legal, non-profit, pets…). Edit
 
 ## Current Dataset Statistics
 
-**3536 pins** · last updated 2026-12-02
+**3555 pins** · last updated 2026-12-02
 
 ### By industry
 | Folder | Industry | Pins |
 |---|---|---|
 | `beauty-cosmetics` | Beauty & Cosmetics | 654 |
 | `fintech-finance` | FinTech & Finance | 300 |
-| `events-entertainment` | Events, Music & Entertainment | 264 |
+| `events-entertainment` | Events, Music & Entertainment | 283 |
 | `fashion-apparel` | Fashion & Apparel | 207 |
 | `food-beverage` | Food & Beverage | 199 |
 | `marketing-agency` | Marketing & Agencies | 155 |
@@ -199,14 +199,14 @@ construction/roofing, healthcare, legal, non-profit, pets…). Edit
 ### By format
 | Format | Pins |
 |---|---|
-| ad-creative | 1608 |
+| ad-creative | 1618 |
 | instagram-post | 677 |
-| poster-flyer | 537 |
+| poster-flyer | 543 |
 | story-reel | 257 |
 | carousel | 151 |
 | other | 124 |
-| display-banner | 48 |
+| display-banner | 49 |
 | email | 40 |
 | landing-page | 37 |
 | packaging | 31 |
-| logo-branding | 26 |
+| logo-branding | 28 |
