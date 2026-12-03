@@ -1,10 +1,10 @@
 {
-  "total_pins": 3572,
-  "updated_at": "2026-12-02T12:31:43+00:00",
+  "total_pins": 3584,
+  "updated_at": "2026-12-03T04:31:40+00:00",
   "by_industry": {
     "beauty-cosmetics": 654,
+    "events-entertainment": 312,
     "fintech-finance": 300,
-    "events-entertainment": 300,
     "fashion-apparel": 207,
     "food-beverage": 199,
     "marketing-agency": 155,
@@ -51,20 +51,20 @@
     "pets": "Pets"
   },
   "by_format": {
-    "ad-creative": 1628,
+    "ad-creative": 1637,
     "instagram-post": 677,
-    "poster-flyer": 549,
+    "poster-flyer": 551,
     "story-reel": 257,
     "carousel": 151,
     "other": 124,
-    "display-banner": 50,
+    "display-banner": 51,
     "email": 40,
     "landing-page": 37,
     "packaging": 31,
     "logo-branding": 28
   },
   "queries": {
-    "event banner ad poster": 201,
+    "event banner ad poster": 213,
     "Fintech": 141,
     "Travel ads": 100,
     "garment industry": 100,
