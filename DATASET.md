@@ -3,13 +3,13 @@
 Graphic-design references (ads & social posts) collected from Pinterest and
 sorted by industry, for training / prompting AI design models.
 
-**3630 pins** · last updated 2026-12-04
+**3639 pins** · last updated 2026-12-04
 
 ## By industry
 | Folder | Industry | Pins |
 |---|---|---|
 | `beauty-cosmetics` | Beauty & Cosmetics | 654 |
-| `events-entertainment` | Events, Music & Entertainment | 358 |
+| `events-entertainment` | Events, Music & Entertainment | 367 |
 | `fintech-finance` | FinTech & Finance | 300 |
 | `fashion-apparel` | Fashion & Apparel | 207 |
 | `food-beverage` | Food & Beverage | 199 |
@@ -35,13 +35,13 @@ sorted by industry, for training / prompting AI design models.
 ## By format
 | Format | Pins |
 |---|---|
-| ad-creative | 1677 |
+| ad-creative | 1684 |
 | instagram-post | 677 |
-| poster-flyer | 557 |
+| poster-flyer | 558 |
 | story-reel | 257 |
 | carousel | 151 |
 | other | 124 |
-| display-banner | 51 |
+| display-banner | 52 |
 | email | 40 |
 | landing-page | 37 |
 | packaging | 31 |
