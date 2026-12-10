@@ -1,6 +1,6 @@
 {
-  "total_pins": 3686,
-  "updated_at": "2026-12-10T08:35:22+00:00",
+  "total_pins": 3702,
+  "updated_at": "2026-12-10T10:31:52+00:00",
   "by_industry": {
     "beauty-cosmetics": 654,
     "events-entertainment": 378,
@@ -22,8 +22,8 @@
     "fitness-sports": 103,
     "nonprofit-cause": 103,
     "legal-professional": 101,
+    "ecommerce-retail": 93,
     "education": 78,
-    "ecommerce-retail": 77,
     "uncategorized": 1
   },
   "industry_labels": {
@@ -51,14 +51,14 @@
     "pets": "Pets"
   },
   "by_format": {
-    "ad-creative": 1723,
+    "ad-creative": 1738,
     "instagram-post": 677,
     "poster-flyer": 563,
     "story-reel": 257,
     "carousel": 151,
     "other": 124,
     "display-banner": 55,
-    "email": 40,
+    "email": 41,
     "landing-page": 37,
     "packaging": 31,
     "logo-branding": 28
@@ -134,6 +134,7 @@
     "nonprofit banner ad poster": 19,
     "ecommerce social media ad creative design": 18,
     "ecommerce banner ad poster": 18,
+    "ecommerce promotional ad campaign": 16,
     "streetwear clothing brand poster design": 10,
     "christmas fintech finance social media ad design": 10,
     "christmas saas tech app promo graphic design": 10,
