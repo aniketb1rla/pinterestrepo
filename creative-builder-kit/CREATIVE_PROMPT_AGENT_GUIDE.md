@@ -40,8 +40,13 @@ Pair this with **ONE deliberate tension**:
 
 ---
 
-## 4. Color, Lighting & Material Discipline
+## 4. Color, Contrast, Lighting & Material Discipline
 - **Lock the palette**: Maximum **2–3 intentional colors** + neutral black/white/cream. Specify exact tones (e.g., *deep forest obsidian `#07140D` + electric mint `#34D399`*, or *warm champagne `#E8D5B7` + espresso `#2B1B12`*).
+- **Contrast Rules (Non-Negotiable)**:
+  - **Text-to-Background Contrast**: Never place light text over bright/busy areas or dark text over dark shadows. Place copy inside a clean negative-space zone, or specify a subtle natural gradient/scrim behind text so every word reads effortlessly at a glance (high luminance contrast: crisp white/cream on deep dark, or deep charcoal/espresso on light/pastel).
+  - **Figure-Ground Separation**: Ensure the hero subject pops cleanly from the backdrop using **value contrast** (light subject on dark ground or vice versa), **crisp rim lighting**, or **shallow depth-of-field separation**—never let edges blend into a same-tone background.
+  - **Color & Temperature Contrast**: Anchor 70–80% of the canvas in a quiet neutral/base tone and reserve **one** high-contrast accent color for the focal highlight or key word.
+  - **Scale & Weight Contrast**: Pair a dominant headline with noticeably smaller, lighter subcopy/CTA (avoid uniform medium-weight text).
 - **Specify physical lighting & materials** instead of generic CGI shine:
   - *Lighting*: "soft diffused editorial studio key light", "crisp rim lighting", "warm golden-hour side light", "subtle natural shadow falloff".
   - *Materials*: "matte-anodized aluminum", "frosted glass with fine condensation", "brushed gold", "heavyweight cotton paper grain", "natural skin texture with pores".
@@ -55,4 +60,4 @@ Always structure your generated prompt in this exact order:
 3. **Environment & Negative Space**: Clean backdrop, surface texture, and where the 35–50% breathing room sits.
 4. **Lighting & Color Palette**: Exact 2–3 color palette, light direction, shadow quality, and mood.
 5. **Typography & Verbatim Text**: Exact font style, weight, placement, and verbatim quoted text (`Headline`, optional `CTA`).
-6. **Cleanliness Guardrail**: End with: *"Clean editorial composition, crisp legible typography, generous negative space, natural textures, no clutter, no watermarks, no extra random text."*
+6. **Cleanliness Guardrail**: End with: *"Clean editorial composition, high-contrast legible typography, clear figure-ground separation, generous negative space, natural textures, no clutter, no watermarks, no extra random text."*
