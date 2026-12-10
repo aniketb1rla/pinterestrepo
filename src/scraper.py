@@ -20,6 +20,16 @@ class NotLoggedIn(RuntimeError):
     pass
 
 
+def _ensure_logged_in(ctx: BrowserContext, page: Page, wait_ms: int = 1500) -> None:
+    """Verify Pinterest session cookies without redundant homepage navigation."""
+    if is_logged_in(ctx):
+        return
+    page.goto(config.PINTEREST_HOME, wait_until="domcontentloaded")
+    page.wait_for_timeout(wait_ms)
+    if not is_logged_in(ctx):
+        raise NotLoggedIn("Not logged in to Pinterest. Run:  python -m src.login")
+
+
 def _best_image(images: dict) -> tuple[str, int, int] | None:
     if not isinstance(images, dict) or not images:
         return None
@@ -218,10 +228,7 @@ def fetch_pin(ctx: BrowserContext, target: str) -> dict | None:
 
     page.on("response", on_response)
     try:
-        page.goto(config.PINTEREST_HOME, wait_until="domcontentloaded")
-        page.wait_for_timeout(1000)
-        if not is_logged_in(ctx):
-            raise NotLoggedIn("Not logged in to Pinterest. Run:  python -m src.login")
+        _ensure_logged_in(ctx, page, wait_ms=1000)
 
         page.goto(target_url, wait_until="domcontentloaded")
         page.wait_for_timeout(2500)
@@ -303,10 +310,7 @@ def fetch_board_pins(ctx: BrowserContext, board_url_or_target: str, limit: int =
 
     page.on("response", on_response)
     try:
-        page.goto(config.PINTEREST_HOME, wait_until="domcontentloaded")
-        page.wait_for_timeout(1000)
-        if not is_logged_in(ctx):
-            raise NotLoggedIn("Not logged in to Pinterest. Run:  python -m src.login")
+        _ensure_logged_in(ctx, page, wait_ms=1000)
 
         page.goto(board_url, wait_until="domcontentloaded")
         page.wait_for_timeout(3500)
@@ -354,10 +358,7 @@ def search_pins(ctx: BrowserContext, query: str, limit: int = 50,
 
     page.on("response", on_response)
     try:
-        page.goto(config.PINTEREST_HOME, wait_until="domcontentloaded")
-        page.wait_for_timeout(1500)
-        if not is_logged_in(ctx):
-            raise NotLoggedIn("Not logged in to Pinterest. Run:  python -m src.login")
+        _ensure_logged_in(ctx, page, wait_ms=1500)
 
         page.goto(f"{config.PINTEREST_HOME}/search/pins/?q={quote_plus(query)}&rs=typed",
                   wait_until="domcontentloaded")
