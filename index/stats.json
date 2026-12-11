@@ -1,6 +1,6 @@
 {
-  "total_pins": 3767,
-  "updated_at": "2026-12-11T10:31:36+00:00",
+  "total_pins": 3781,
+  "updated_at": "2026-12-11T12:32:19+00:00",
   "by_industry": {
     "beauty-cosmetics": 654,
     "events-entertainment": 378,
@@ -9,12 +9,12 @@
     "food-beverage": 199,
     "marketing-agency": 155,
     "travel-hospitality": 152,
+    "legal-professional": 129,
     "tech-saas": 128,
     "home-interiors": 128,
     "jewelry-luxury": 123,
     "health-wellness": 123,
     "real-estate": 117,
-    "legal-professional": 115,
     "education": 115,
     "construction-trades": 113,
     "healthcare-medical": 113,
@@ -51,7 +51,7 @@
     "pets": "Pets"
   },
   "by_format": {
-    "ad-creative": 1802,
+    "ad-creative": 1816,
     "instagram-post": 678,
     "poster-flyer": 563,
     "story-reel": 257,
@@ -114,6 +114,7 @@
     "the ordinary skincare branding post": 36,
     "glossier social media ad design": 33,
     "Meta ads": 29,
+    "legal services promotional ad campaign": 28,
     "ecommerce": 27,
     "Skincare Carousel": 24,
     "gaming social media ad creative design": 20,
@@ -138,7 +139,6 @@
     "education promotional ad campaign": 18,
     "ecommerce promotional ad campaign": 16,
     "ecommerce retail social media ad creative design": 14,
-    "legal services promotional ad campaign": 14,
     "streetwear clothing brand poster design": 10,
     "christmas fintech finance social media ad design": 10,
     "christmas saas tech app promo graphic design": 10,
