@@ -1,6 +1,6 @@
 {
-  "total_pins": 3848,
-  "updated_at": "2026-12-14T12:31:29+00:00",
+  "total_pins": 3867,
+  "updated_at": "2026-12-15T08:31:47+00:00",
   "by_industry": {
     "beauty-cosmetics": 654,
     "events-entertainment": 378,
@@ -13,6 +13,7 @@
     "legal-professional": 129,
     "tech-saas": 128,
     "home-interiors": 128,
+    "gaming-esports": 128,
     "jewelry-luxury": 123,
     "health-wellness": 123,
     "fitness-sports": 122,
@@ -23,7 +24,6 @@
     "healthcare-medical": 113,
     "pets": 112,
     "automotive": 112,
-    "gaming-esports": 109,
     "uncategorized": 1
   },
   "industry_labels": {
@@ -51,7 +51,7 @@
     "pets": "Pets"
   },
   "by_format": {
-    "ad-creative": 1883,
+    "ad-creative": 1902,
     "instagram-post": 678,
     "poster-flyer": 563,
     "story-reel": 257,
@@ -135,6 +135,7 @@
     "nonprofit banner ad poster": 19,
     "online course social media ad creative design": 19,
     "fitness sports social media ad creative design": 19,
+    "gaming esports promotional ad campaign": 19,
     "ecommerce social media ad creative design": 18,
     "ecommerce banner ad poster": 18,
     "education promotional ad campaign": 18,
