@@ -167,7 +167,7 @@ construction/roofing, healthcare, legal, non-profit, pets…). Edit
 
 ## Current Dataset Statistics
 
-**3924 pins** · last updated 2026-12-16
+**3938 pins** · last updated 2026-12-16
 
 ### By industry
 | Folder | Industry | Pins |
@@ -187,19 +187,19 @@ construction/roofing, healthcare, legal, non-profit, pets…). Edit
 | `tech-saas` | Tech, SaaS & Apps | 128 |
 | `home-interiors` | Home, Interiors & Furniture | 128 |
 | `gaming-esports` | Gaming & Esports | 128 |
+| `healthcare-medical` | Healthcare & Medical | 127 |
 | `jewelry-luxury` | Jewelry & Luxury | 123 |
 | `health-wellness` | Health & Wellness | 123 |
 | `fitness-sports` | Fitness & Sports | 122 |
 | `nonprofit-cause` | Non-profit & Causes | 118 |
 | `real-estate` | Real Estate | 117 |
 | `education` | Education & Courses | 115 |
-| `healthcare-medical` | Healthcare & Medical | 113 |
 | `uncategorized` | uncategorized | 1 |
 
 ### By format
 | Format | Pins |
 |---|---|
-| ad-creative | 1959 |
+| ad-creative | 1973 |
 | instagram-post | 678 |
 | poster-flyer | 563 |
 | story-reel | 257 |
