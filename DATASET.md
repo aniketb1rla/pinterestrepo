@@ -3,7 +3,7 @@
 Graphic-design references (ads & social posts) collected from Pinterest and
 sorted by industry, for training / prompting AI design models.
 
-**4045 pins** · last updated 2026-12-22
+**4063 pins** · last updated 2026-12-22
 
 ## By industry
 | Folder | Industry | Pins |
@@ -16,6 +16,7 @@ sorted by industry, for training / prompting AI design models.
 | `real-estate` | Real Estate | 157 |
 | `marketing-agency` | Marketing & Agencies | 155 |
 | `travel-hospitality` | Travel & Hospitality | 152 |
+| `jewelry-luxury` | Jewelry & Luxury | 141 |
 | `ecommerce-retail` | E-commerce & Retail | 140 |
 | `health-wellness` | Health & Wellness | 139 |
 | `fitness-sports` | Fitness & Sports | 139 |
@@ -29,13 +30,12 @@ sorted by industry, for training / prompting AI design models.
 | `home-interiors` | Home, Interiors & Furniture | 128 |
 | `gaming-esports` | Gaming & Esports | 128 |
 | `healthcare-medical` | Healthcare & Medical | 127 |
-| `jewelry-luxury` | Jewelry & Luxury | 123 |
 | `uncategorized` | uncategorized | 1 |
 
 ## By format
 | Format | Pins |
 |---|---|
-| ad-creative | 2079 |
+| ad-creative | 2097 |
 | instagram-post | 679 |
 | poster-flyer | 563 |
 | story-reel | 257 |
