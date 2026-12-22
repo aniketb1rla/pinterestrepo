@@ -1,6 +1,6 @@
 {
-  "total_pins": 4029,
-  "updated_at": "2026-12-22T06:31:38+00:00",
+  "total_pins": 4045,
+  "updated_at": "2026-12-22T08:31:42+00:00",
   "by_industry": {
     "beauty-cosmetics": 654,
     "events-entertainment": 378,
@@ -11,6 +11,7 @@
     "marketing-agency": 155,
     "travel-hospitality": 152,
     "ecommerce-retail": 140,
+    "health-wellness": 139,
     "fitness-sports": 139,
     "education": 135,
     "construction-trades": 133,
@@ -23,7 +24,6 @@
     "gaming-esports": 128,
     "healthcare-medical": 127,
     "jewelry-luxury": 123,
-    "health-wellness": 123,
     "uncategorized": 1
   },
   "industry_labels": {
@@ -51,7 +51,7 @@
     "pets": "Pets"
   },
   "by_format": {
-    "ad-creative": 2063,
+    "ad-creative": 2079,
     "instagram-post": 679,
     "poster-flyer": 563,
     "story-reel": 257,
@@ -148,6 +148,7 @@
     "fitness gym promotional ad campaign": 17,
     "ecommerce promotional ad campaign": 16,
     "online store promotional ad campaign": 16,
+    "health wellness social media ad creative design": 16,
     "nonprofit promotional ad campaign": 15,
     "ecommerce retail social media ad creative design": 14,
     "healthcare social media ad creative design": 14,
