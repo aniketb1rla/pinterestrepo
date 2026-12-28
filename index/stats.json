@@ -1,6 +1,6 @@
 {
-  "total_pins": 4206,
-  "updated_at": "2026-12-28T06:31:52+00:00",
+  "total_pins": 4221,
+  "updated_at": "2026-12-28T08:31:51+00:00",
   "by_industry": {
     "beauty-cosmetics": 654,
     "events-entertainment": 378,
@@ -8,12 +8,12 @@
     "fashion-apparel": 207,
     "food-beverage": 199,
     "gaming-esports": 162,
+    "nonprofit-cause": 160,
     "real-estate": 157,
     "marketing-agency": 155,
     "travel-hospitality": 152,
     "automotive": 150,
     "pets": 147,
-    "nonprofit-cause": 145,
     "tech-saas": 143,
     "legal-professional": 143,
     "home-interiors": 143,
@@ -51,7 +51,7 @@
     "pets": "Pets"
   },
   "by_format": {
-    "ad-creative": 2236,
+    "ad-creative": 2251,
     "instagram-post": 679,
     "poster-flyer": 567,
     "story-reel": 257,
@@ -158,6 +158,7 @@
     "nonprofit promotional ad campaign": 15,
     "tech saas social media ad creative design": 15,
     "home interior promotional ad campaign": 15,
+    "charity awareness social media ad creative design": 15,
     "ecommerce retail social media ad creative design": 14,
     "healthcare social media ad creative design": 14,
     "charity donation social media ad creative design": 14,
