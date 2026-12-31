@@ -1,6 +1,6 @@
 {
-  "total_pins": 4276,
-  "updated_at": "2026-12-29T10:31:54+00:00",
+  "total_pins": 4295,
+  "updated_at": "2026-12-31T04:32:00+00:00",
   "by_industry": {
     "beauty-cosmetics": 654,
     "events-entertainment": 378,
@@ -9,6 +9,7 @@
     "food-beverage": 199,
     "gaming-esports": 162,
     "nonprofit-cause": 160,
+    "fitness-sports": 158,
     "real-estate": 157,
     "marketing-agency": 155,
     "health-wellness": 155,
@@ -23,7 +24,6 @@
     "healthcare-medical": 143,
     "jewelry-luxury": 141,
     "ecommerce-retail": 140,
-    "fitness-sports": 139,
     "uncategorized": 1
   },
   "industry_labels": {
@@ -51,13 +51,13 @@
     "pets": "Pets"
   },
   "by_format": {
-    "ad-creative": 2300,
+    "ad-creative": 2309,
     "instagram-post": 679,
-    "poster-flyer": 571,
+    "poster-flyer": 578,
     "story-reel": 257,
     "carousel": 151,
     "other": 124,
-    "display-banner": 57,
+    "display-banner": 60,
     "email": 41,
     "landing-page": 37,
     "packaging": 31,
@@ -143,6 +143,7 @@
     "automotive promotional ad campaign": 19,
     "automotive instagram ad creative design": 19,
     "online learning promotional ad campaign": 19,
+    "fitness gym banner ad poster": 19,
     "ecommerce social media ad creative design": 18,
     "ecommerce banner ad poster": 18,
     "education promotional ad campaign": 18,
