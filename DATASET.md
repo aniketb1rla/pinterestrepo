@@ -3,7 +3,7 @@
 Graphic-design references (ads & social posts) collected from Pinterest and
 sorted by industry, for training / prompting AI design models.
 
-**4332 pins** · last updated 2026-12-31
+**4347 pins** · last updated 2026-12-31
 
 ## By industry
 | Folder | Industry | Pins |
@@ -16,6 +16,7 @@ sorted by industry, for training / prompting AI design models.
 | `gaming-esports` | Gaming & Esports | 162 |
 | `jewelry-luxury` | Jewelry & Luxury | 160 |
 | `nonprofit-cause` | Non-profit & Causes | 160 |
+| `tech-saas` | Tech, SaaS & Apps | 158 |
 | `ecommerce-retail` | E-commerce & Retail | 158 |
 | `fitness-sports` | Fitness & Sports | 158 |
 | `real-estate` | Real Estate | 157 |
@@ -26,7 +27,6 @@ sorted by industry, for training / prompting AI design models.
 | `travel-hospitality` | Travel & Hospitality | 152 |
 | `automotive` | Automotive | 150 |
 | `pets` | Pets | 147 |
-| `tech-saas` | Tech, SaaS & Apps | 143 |
 | `legal-professional` | Legal & Professional Services | 143 |
 | `home-interiors` | Home, Interiors & Furniture | 143 |
 | `healthcare-medical` | Healthcare & Medical | 143 |
@@ -35,13 +35,13 @@ sorted by industry, for training / prompting AI design models.
 ## By format
 | Format | Pins |
 |---|---|
-| ad-creative | 2342 |
+| ad-creative | 2355 |
 | instagram-post | 679 |
-| poster-flyer | 579 |
+| poster-flyer | 580 |
 | story-reel | 257 |
 | carousel | 151 |
 | other | 124 |
-| display-banner | 63 |
+| display-banner | 64 |
 | email | 41 |
 | landing-page | 37 |
 | packaging | 31 |
